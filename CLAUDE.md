@@ -140,3 +140,17 @@ when a `v<version>` tag is pushed. Don't build release files locally or run
   public). Never move or force-push an already pushed tag.
 - Full routine for people: README "Releasing" and
   `docs/BUILDING-WINDOWS.md#releasing`.
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in GitHub Issues (`fabiosouzajr/shortwave-windows`), via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
